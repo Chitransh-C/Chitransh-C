@@ -4,7 +4,7 @@
 
 ### AI-Focused Full-Stack Developer • Enterprise Software Engineer • Automation Builder
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&random=false&width=80%&lines=Building+AI-powered+applications;Modernizing+legacy+software;Developing+enterprise+systems;Creating+automation+and+workflow+tools;Full-Stack+Developer+with+AI+focus" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&random=false&width=650&lines=Building+AI-powered+applications;Modernizing+legacy+software;Developing+enterprise+systems;Creating+automation+and+workflow+tools;Full-Stack+Developer+with+AI+focus" alt="Typing SVG" />
 
 </div>
 
